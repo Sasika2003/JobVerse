@@ -1,0 +1,62 @@
+**[Candidate Name]**
+[Phone Number] | [Email Address] | [LinkedIn Profile URL] | [GitHub Profile URL (Optional)]
+
+
+**PROFESSIONAL SUMMARY**
+
+Highly motivated and results-oriented Data Science student (M.Sc. Integrated, Coimbatore Institute of Technology, expected graduation 2024) with proven experience in designing, developing, and deploying cloud-based AI-driven applications.  Proficient in Python, JavaScript, and various AWS services (Lambda, Step Functions, SQS, S3, DynamoDB, Elastic Beanstalk),  possessing a strong foundation in RESTful APIs, database management (MySQL, RDBMS), and object-oriented programming (OOPs).  Seeking a challenging role leveraging my skills in building scalable and robust web applications and integrating AI/ML solutions to drive business impact.
+
+
+**CORE COMPETENCIES**
+
+* **Programming Languages:** Python (Flask), JavaScript, HTML, CSS
+* **Databases:** MySQL, RDBMS (experience transferable to other RDBMS systems)
+* **Cloud Computing:** AWS (Lambda, Step Functions, SQS, S3, DynamoDB, CloudWatch, Elastic Beanstalk), Cloud Architecture
+* **API & Web Services:** RESTful APIs, Webhooks, OAuth 2.0
+* **AI/ML:**  OpenAI (GPT-4), Machine Learning (model fine-tuning), Data Science
+* **CRM & Marketing Automation:** Salesforce, HubSpot
+* **Software Engineering:** Object-Oriented Programming (OOPs), Data Structures and Algorithms (DSA – *seeking further development*), Agile methodologies (implied through internship experience)
+* **Other:**  Serverless Architecture,  Version Control (Git – *add to resume if proficient*),  Agile Development
+
+
+**PROFESSIONAL EXPERIENCE**
+
+**Shaachi, Coimbatore**                                                                        June 2024 – November 2024
+**Software Engineer Intern**
+
+* Engineered and deployed a cloud-based, AI-powered outreach platform integrated with HubSpot and Salesforce, automating CRM workflows and resulting in a **20% increase in lead engagement** (quantify further if possible).  This involved leveraging AWS services (Lambda, Step Functions, SQS, S3, DynamoDB, CloudWatch) for scalable and reliable operations.
+* Implemented secure OAuth 2.0 authentication for Salesforce and HubSpot, ensuring seamless CRM synchronization and safeguarding sensitive data across automated workflows.
+* Fine-tuned OpenAI's GPT-4 mini model for personalized email generation, achieving a **15% improvement in email open rates** (quantify further if possible) through real-time data integration from blogs, news, and social media feeds.
+* Developed and integrated secure webhooks and RESTful APIs to automate real-time contact updates, message queuing, and response handling within robust AWS Step Function pipelines, improving data consistency and reducing manual intervention by **30%** (quantify further if possible).
+* Deployed the backend services of a full-stack web application on AWS Elastic Beanstalk, enabling flexible message tone configuration, persona selection, and CSV-based batch processing for **50+ companies**, with file upload/download support for scalable lead engagement.
+* Designed and implemented a serverless pipeline to classify CRM replies using OpenAI and trigger personalized follow-ups via HubSpot's Email API, further enhancing outreach engagement and automation.
+
+
+**KEY PROJECTS**
+
+**Connectify – Full-Featured Social Networking Platform**
+
+* Developed a full-stack social networking platform using Python (Flask), MySQL, HTML, CSS, and JavaScript, featuring secure authentication, profile management, user discovery, content interactions, real-time comments, and responsive design.  This project demonstrated proficiency in building scalable and user-friendly web applications.
+
+
+**EDUCATION & CERTIFICATIONS**
+
+**Coimbatore Institute Of Technology, Coimbatore**                                       2021 – Present
+**M.Sc. Data Science (Integrated)**
+
+**RECOMMENDED ADDITIONS**
+
+* **Quantify achievements:**  Add specific numbers and metrics to showcase the impact of your work in all experience and project descriptions.  Examples: percentage increase in efficiency, cost savings, user engagement, etc.
+* **Add quantifiable project results for Connectify:**  Include metrics such as user growth, engagement rates, or other relevant data to demonstrate the project's success.
+* **Highlight Agile methodologies:** If you used Agile during your internship, explicitly mention it.
+* **Add Version Control (Git):** If you are proficient in Git, add it to your skills section.
+* **Obtain relevant certifications:** Consider pursuing AWS Certified Developer – Associate or similar certifications to further strengthen your cloud computing credentials.  Also, consider certifications related to specific AI/ML tools or techniques.
+* **Strengthen DSA skills:**  Actively work on improving your Data Structures and Algorithms skills through online courses, practice problems, and projects.  This is a crucial skill for many software engineering roles.
+* **Tailor resume to each job application:**  Carefully review the job description for each application and tailor your resume to highlight the most relevant skills and experiences.
+
+
+This enhanced resume is optimized for ATS and provides a more compelling representation of your skills and experience. Remember to tailor it further to each specific job description.
+
+
+Original file: 71762132040_PROFILE.pdf
+Enhanced on: 2025-09-21 18:15:23

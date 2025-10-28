@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Results - AI Resume Matcher</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* Enhanced styles for better presentation */
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .card { background: #fff; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; padding: 20px; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .match-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 20px 0; }
+        .stat-card { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 10px; text-align: center; }
+        .stat-number { font-size: 2.5em; font-weight: bold; margin-bottom: 10px; }
+        .stat-label { font-size: 1em; opacity: 0.9; }
+        .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
+        .skill-category h4 { margin-bottom: 15px; }
+        .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .skill-tag { padding: 6px 12px; border-radius: 20px; font-size: 0.9em; font-weight: 500; }
+        .skill-tag.matched { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .skill-tag.missing { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .content-section { margin: 20px 0; }
+        .content-text { background: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 4px solid #007bff; margin: 15px 0; white-space: pre-wrap; line-height: 1.6; }
+        .questions-list { padding-left: 20px; }
+        .questions-list li { margin-bottom: 15px; line-height: 1.6; }
+        .btn { display: inline-block; padding: 12px 24px; background: #007bff; color: white; text-decoration: none; border-radius: 6px; margin: 5px; transition: background 0.3s; }
+        .btn:hover { background: #0056b3; }
+        .btn-success { background: #28a745; }
+        .btn-success:hover { background: #1e7e34; }
+        .btn-secondary { background: #6c757d; }
+        .btn-secondary:hover { background: #545b62; }
+        .navigation { margin-top: 30px; text-align: center; }
+        .download-section { text-align: center; margin-top: 20px; }
+        .alert { padding: 15px; margin-bottom: 20px; border-radius: 6px; }
+        .alert-error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .alert-success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .progress-indicator { background: #e9ecef; height: 20px; border-radius: 10px; overflow: hidden; margin: 20px 0; }
+        .progress-bar { height: 100%; background: linear-gradient(90deg, #28a745, #20c997); transition: width 1s ease-in-out; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>📊 Analysis Results</h1>
+                <p>Your resume has been analyzed and enhanced. Here are the results:</p>
+            </div>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }}">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+        </div>
+
+        <!-- Match Statistics -->
+        <div class="card">
+            <h3>🎯 Match Analysis</h3>
+            {% if matches %}
+                <div class="progress-indicator">
+                    <div class="progress-bar" style="width: {{ matches.get('overall_match_score', 0) }}%"></div>
+                </div>
+                <div class="match-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">{{ matches.get('overall_match_score', 0) }}%</div>
+                        <div class="stat-label">Overall Match Score</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">{{ matches.get('matched_skills', [])|length }}</div>
+                        <div class="stat-label">Skills Matched</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">{{ matches.get('missing_skills', [])|length }}</div>
+                        <div class="stat-label">Skills Missing</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">{{ (matches.get('matched_skills', [])|length) + (matches.get('missing_skills', [])|length) }}</div>
+                        <div class="stat-label">Total Skills Analyzed</div>
+                    </div>
+                </div>
+            {% else %}
+                <div class="alert alert-error">
+                    <p>No matching data available. Please try processing your resume again.</p>
+                </div>
+            {% endif %}
+        </div>
+
+        <!-- Skills Analysis -->
+        {% if matches %}
+        <div class="card">
+            <h3>🔍 Skills Analysis</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>✅ Matched Skills</h4>
+                    <div class="skill-tags">
+                        {% for skill in matches.get('matched_skills', []) %}
+                            <span class="skill-tag matched">{{ skill }}</span>
+                        {% endfor %}
+                        {% if not matches.get('matched_skills', []) %}
+                            <span style="color: #7f8c8d; font-style: italic;">No skills matched yet</span>
+                        {% endif %}
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>❌ Missing Skills</h4>
+                    <div class="skill-tags">
+                        {% for skill in matches.get('missing_skills', []) %}
+                            <span class="skill-tag missing">{{ skill }}</span>
+                        {% endfor %}
+                        {% if not matches.get('missing_skills', []) %}
+                            <span style="color: #27ae60; font-style: italic;">All required skills matched! 🎉</span>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Analysis Details -->
+            {% if matches.get('strengths') %}
+            <div style="margin-top: 30px;">
+                <h4>💪 Your Strengths</h4>
+                <ul>
+                    {% for strength in matches.get('strengths', []) %}
+                        <li>{{ strength }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            {% if matches.get('recommendations') %}
+            <div style="margin-top: 20px;">
+                <h4>💡 Recommendations</h4>
+                <ul>
+                    {% for recommendation in matches.get('recommendations', []) %}
+                        <li>{{ recommendation }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        <!-- Improvement Plan -->
+        {% if improvement_plan %}
+        <div class="card">
+            <div class="results-section">
+                <h3>🚀 Skills Improvement Plan</h3>
+                <div class="content-section">
+                    <h4>Personalized development roadmap:</h4>
+                    <div class="content-text">{{ improvement_plan }}</div>
+                </div>
+                <div class="download-section">
+                    <a href="/download/improvement_plan" class="btn btn-success">📥 Download Improvement Plan</a>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- LinkedIn Optimization -->
+        {% if linkedin_tips %}
+        <div class="card">
+            <div class="results-section">
+                <h3>💼 LinkedIn Profile Optimization</h3>
+                <div class="content-section">
+                    <h4>Optimize your LinkedIn profile:</h4>
+                    <div class="content-text">{{ linkedin_tips }}</div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Enhanced Resume -->
+        {% if resume %}
+        <div class="card">
+            <div class="results-section">
+                <h3>📝 Enhanced Resume</h3>
+                <div class="content-section">
+                    <h4>Your improved resume tailored for this position:</h4>
+                    <div class="content-text">{{ resume }}</div>
+                </div>
+                <div class="download-section">
+                    <a href="/download/resume" class="btn btn-success">📥 Download Resume</a>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Cover Letter -->
+        {% if cover_letter %}
+        <div class="card">
+            <div class="results-section">
+                <h3>📄 Cover Letter</h3>
+                <div class="content-section">
+                    <h4>Personalized cover letter for this position:</h4>
+                    <div class="content-text">{{ cover_letter }}</div>
+                </div>
+                <div class="download-section">
+                    <a href="/download/cover_letter" class="btn btn-success">📥 Download Cover Letter</a>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Interview Questions -->
+        {% if questions %}
+        <div class="card">
+            <div class="results-section">
+                <h3>🎤 Interview Questions</h3>
+                <p>Practice these AI-generated questions tailored to your background and the job requirements:</p>
+                <ol class="questions-list">
+                    {% for question in questions %}
+                        <li><strong>Question {{ loop.index }}:</strong> {{ question }}</li>
+                    {% endfor %}
+                </ol>
+                <div class="navigation">
+                    <a href="/interview" class="btn">🎯 Start Interview Simulation</a>
+                    <a href="/" class="btn btn-secondary">🔄 Analyze Another Resume</a>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Session Information -->
+        {% if session_active %}
+        <div class="card">
+            <div class="results-section">
+                <h3>📋 Session Information</h3>
+                <p style="color: #28a745;">✅ Your session is active and ready for interview simulation.</p>
+                <div style="margin-top: 15px;">
+                    <a href="/api/match-score" class="btn btn-secondary" target="_blank">📊 View API Match Score</a>
+                    <a href="/api/skills-analysis" class="btn btn-secondary" target="_blank">🔍 View Skills API</a>
+                    <button onclick="resetSession()" class="btn btn-secondary">🔄 Reset Session</button>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Additional Metrics -->
+        {% if matches and matches.get('semantic_score') %}
+        <div class="card">
+            <div class="results-section">
+                <h3>📈 Additional Metrics</h3>
+                <div class="match-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">{{ "%.2f"|format(matches.semantic_score) }}</div>
+                        <div class="stat-label">Semantic Similarity</div>
+                    </div>
+                    {% if matches.get('keyword_density') %}
+                    <div class="stat-card">
+                        <div class="stat-number">{{ "%.1f"|format(matches.keyword_density) }}%</div>
+                        <div class="stat-label">Keyword Density</div>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+
+    <script>
+        // Enhanced JavaScript functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate stat numbers
+            const statNumbers = document.querySelectorAll('.stat-number');
+            statNumbers.forEach(stat => {
+                const finalValue = stat.textContent.replace(/[^\d.-]/g, ''); // Remove non-numeric chars except . and -
+                if (!isNaN(finalValue) && finalValue !== '') {
+                    const originalText = stat.textContent;
+                    stat.textContent = '0' + originalText.replace(finalValue, ''); // Keep % or other suffixes
+                    const increment = parseFloat(finalValue) / 50;
+                    let current = 0;
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= parseFloat(finalValue)) {
+                            stat.textContent = originalText;
+                            clearInterval(timer);
+                        } else {
+                            const suffix = originalText.replace(finalValue, '');
+                            stat.textContent = Math.floor(current) + suffix;
+                        }
+                    }, 30);
+                }
+            });
+
+            // Animate progress bar
+            setTimeout(() => {
+                const progressBar = document.querySelector('.progress-bar');
+                if (progressBar) {
+                    const width = progressBar.style.width;
+                    progressBar.style.width = '0%';
+                    setTimeout(() => {
+                        progressBar.style.width = width;
+                    }, 500);
+                }
+            }, 100);
+        });
+
+        // Reset session function
+        function resetSession() {
+            if (confirm('Are you sure you want to reset your session? This will clear all current data.')) {
+                fetch('/reset-session', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('Session reset successfully!');
+                        window.location.href = '/';
+                    } else {
+                        alert('Error resetting session: ' + data.error);
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Error resetting session');
+                });
+            }
+        }
+
+        // Save interview session function
+        function saveSession() {
+            fetch('/save-interview-session', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                }
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    alert('Session saved successfully as: ' + data.filename);
+                } else {
+                    alert('Error saving session: ' + data.error);
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('Error saving session');
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+[2025-09-21 17:51:01] Application started: Enhanced Resume Matcher v2.0 - Full Version
+[2025-09-21 17:51:04] Application started: Enhanced Resume Matcher v2.0 - Full Version
+[2025-09-21 17:51:07] Request: GET index
+[2025-09-21 17:51:21] Request: POST index
+[2025-09-21 17:51:21] Resume upload attempt: User initiated resume processing
+[2025-09-21 17:51:21] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 17:51:32] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 17:51:32] Analysis started: Generating comprehensive match analysis
+[2025-09-21 17:52:13] Analysis completed: Match score: 0
+[2025-09-21 17:58:22] Application started: Enhanced Resume Matcher v2.0 - Full Version
+[2025-09-21 17:58:45] Application started: Enhanced Resume Matcher v2.0 - Full Version
+[2025-09-21 17:58:48] Application started: Enhanced Resume Matcher v2.0 - Full Version
+[2025-09-21 17:58:48] Request: GET index
+[2025-09-21 17:59:02] Request: POST index
+[2025-09-21 17:59:02] Resume upload attempt: User initiated resume processing
+[2025-09-21 17:59:02] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 17:59:09] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 17:59:09] Analysis started: Generating comprehensive match analysis
+[2025-09-21 17:59:46] Analysis completed: Match score: 86
+[2025-09-21 18:00:18] Request: GET interview
+[2025-09-21 18:00:18] Request: GET index
+[2025-09-21 18:08:33] Application started: Enhanced Resume Matcher v2.0 - Full Version
+[2025-09-21 18:08:36] Application started: Enhanced Resume Matcher v2.0 - Full Version
+[2025-09-21 18:08:45] Request: GET index
+[2025-09-21 18:08:58] Request: POST index
+[2025-09-21 18:08:58] Resume upload attempt: User initiated resume processing
+[2025-09-21 18:08:58] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 18:09:04] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 18:09:04] Analysis started: Generating comprehensive match analysis
+[2025-09-21 18:09:41] Analysis completed: Match score: 83
+[2025-09-21 18:10:03] Request: GET interview
+[2025-09-21 18:10:03] Request: GET index
+[2025-09-21 18:14:32] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:14:42] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:14:45] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:14:52] Request: GET index
+[2025-09-21 18:15:07] Request: POST index
+[2025-09-21 18:15:07] Resume upload attempt: User initiated resume processing
+[2025-09-21 18:15:07] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 18:15:14] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 18:15:14] Analysis started: Generating comprehensive match analysis
+[2025-09-21 18:15:51] Analysis completed: Match score: 86
+[2025-09-21 18:16:00] Request: GET interview
+[2025-09-21 18:16:35] Request: POST interview
+[2025-09-21 18:16:35] Generating feedback: Question 1
+[2025-09-21 18:55:15] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:21] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:21] Request: GET index
+[2025-09-21 18:55:27] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:37] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:42] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:47] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:52] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:52] Request: POST index
+[2025-09-21 18:55:52] Resume upload attempt: User initiated resume processing
+[2025-09-21 18:55:52] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 18:55:59] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:55:59] Request: POST index
+[2025-09-21 18:55:59] Resume upload attempt: User initiated resume processing
+[2025-09-21 18:55:59] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 18:56:06] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:56:10] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 18:58:51] Request: POST index
+[2025-09-21 18:58:51] Resume upload attempt: User initiated resume processing
+[2025-09-21 18:58:51] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 18:58:54] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 18:58:54] Analysis started: Generating comprehensive match analysis
+[2025-09-21 18:58:59] Analysis completed: Match score: 100
+[2025-09-21 19:00:27] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 19:00:30] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 19:00:43] Request: GET index
+[2025-09-21 19:00:59] Request: POST index
+[2025-09-21 19:00:59] Resume upload attempt: User initiated resume processing
+[2025-09-21 19:00:59] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 19:01:02] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 19:01:02] Analysis started: Generating comprehensive match analysis
+[2025-09-21 19:01:07] Analysis completed: Match score: 100
+[2025-09-21 19:02:32] Request: GET index
+[2025-09-21 19:03:05] Request: POST index
+[2025-09-21 19:03:05] Resume upload attempt: User initiated resume processing
+[2025-09-21 19:03:05] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 19:03:06] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 19:03:06] Analysis started: Generating comprehensive match analysis
+[2025-09-21 19:03:12] Analysis completed: Match score: 100
+[2025-09-21 19:03:53] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 19:03:55] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 19:03:56] Request: GET index
+[2025-09-21 19:04:10] Request: POST index
+[2025-09-21 19:04:10] Resume upload attempt: User initiated resume processing
+[2025-09-21 19:04:10] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-21 19:04:16] Parsing completed: Both resume and JD parsed successfully
+[2025-09-21 19:04:16] Analysis started: Generating comprehensive match analysis
+[2025-09-21 19:04:54] Analysis completed: Match score: 77
+[2025-09-21 19:07:01] Request: GET interview
+[2025-09-21 19:07:16] Request: POST interview
+[2025-09-21 19:07:16] Generating feedback: Question 1
+[2025-09-21 19:07:54] Request: GET index
+[2025-09-21 22:09:04] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 22:09:07] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 22:10:49] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 22:10:53] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-21 22:11:54] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:40:29] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:40:35] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:40:42] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:40:59] Request: GET index
+[2025-09-25 11:41:00] Request: GET None
+[2025-09-25 11:42:38] Request: POST index
+[2025-09-25 11:42:38] Resume upload attempt: User initiated resume processing
+[2025-09-25 11:42:38] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-25 11:42:45] Parsing completed: Both resume and JD parsed successfully
+[2025-09-25 11:42:45] Analysis started: Generating comprehensive match analysis
+[2025-09-25 11:43:14] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:43:15] Request: POST index
+[2025-09-25 11:43:15] Resume upload attempt: User initiated resume processing
+[2025-09-25 11:43:15] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-25 11:44:22] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:44:34] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:45:09] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:45:26] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:45:31] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 11:45:31] Request: GET index
+[2025-09-25 11:45:32] Request: GET None
+[2025-09-25 11:45:40] Request: POST index
+[2025-09-25 11:45:40] Resume upload attempt: User initiated resume processing
+[2025-09-25 11:45:40] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-25 11:45:55] Parsing completed: Both resume and JD parsed successfully
+[2025-09-25 11:45:55] Analysis started: Generating comprehensive match analysis
+[2025-09-25 11:46:49] Analysis completed: Match score: 91
+[2025-09-25 11:46:49] Request: GET None
+[2025-09-25 11:58:10] Request: GET interview
+[2025-09-25 11:58:11] Request: GET None
+[2025-09-25 12:00:14] Request: POST interview
+[2025-09-25 12:00:14] Generating feedback: Question 1
+[2025-09-25 12:00:28] Request: GET None
+[2025-09-25 12:02:30] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-09-25 12:07:00] Request: GET index
+[2025-09-25 12:07:00] Request: GET None
+[2025-09-25 12:10:14] Request: POST index
+[2025-09-25 12:10:14] Resume upload attempt: User initiated resume processing
+[2025-09-25 12:10:14] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-09-25 12:10:20] Parsing completed: Both resume and JD parsed successfully
+[2025-09-25 12:10:20] Analysis started: Generating comprehensive match analysis
+[2025-09-25 12:11:01] Analysis completed: Match score: 91
+[2025-09-25 12:11:01] Request: GET None
+[2025-10-07 09:55:00] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:03] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:09] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:14] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:18] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:19] Request: GET index
+[2025-10-07 09:55:20] Request: GET None
+[2025-10-07 09:55:25] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:32] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:40] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:46] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 09:55:50] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 10:16:36] Request: POST index
+[2025-10-07 10:16:36] Resume upload attempt: User initiated resume processing
+[2025-10-07 10:16:36] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 10:16:38] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 10:16:38] Analysis started: Generating comprehensive match analysis
+[2025-10-07 10:16:40] Analysis completed: Match score: 100
+[2025-10-07 10:16:41] Request: GET None
+[2025-10-07 10:17:26] Request: GET index
+[2025-10-07 10:17:26] Request: GET None
+[2025-10-07 10:17:49] Request: POST index
+[2025-10-07 10:17:49] Resume upload attempt: User initiated resume processing
+[2025-10-07 10:17:49] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 10:17:50] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 10:17:50] Analysis started: Generating comprehensive match analysis
+[2025-10-07 10:17:53] Analysis completed: Match score: 100
+[2025-10-07 10:17:53] Request: GET None
+[2025-10-07 10:49:30] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 10:49:34] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 10:49:45] Request: GET index
+[2025-10-07 10:50:16] Request: POST index
+[2025-10-07 10:50:16] Resume upload attempt: User initiated resume processing
+[2025-10-07 10:50:16] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 10:50:31] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 10:50:31] Analysis started: Generating comprehensive match analysis
+[2025-10-07 10:51:23] Analysis completed: Match score: 100
+[2025-10-07 11:18:00] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:18:11] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:18:14] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:18:24] Request: GET index
+[2025-10-07 11:18:24] Request: GET None
+[2025-10-07 11:18:28] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:19:50] Request: POST index
+[2025-10-07 11:19:50] Resume upload attempt: User initiated resume processing
+[2025-10-07 11:19:50] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 11:19:50] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 11:19:50] Analysis started: Generating comprehensive match analysis
+[2025-10-07 11:19:50] Analysis completed: Match score: 100
+[2025-10-07 11:19:51] Request: GET None
+[2025-10-07 11:24:26] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:24:28] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:24:39] Request: GET index
+[2025-10-07 11:24:39] Request: GET None
+[2025-10-07 11:25:02] Request: POST index
+[2025-10-07 11:25:02] Resume upload attempt: User initiated resume processing
+[2025-10-07 11:25:02] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 11:25:02] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 11:25:02] Analysis started: Generating comprehensive match analysis
+[2025-10-07 11:25:02] Analysis completed: Match score: 100
+[2025-10-07 11:28:50] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:28:53] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:29:02] Request: GET index
+[2025-10-07 11:29:22] Request: POST index
+[2025-10-07 11:29:22] Resume upload attempt: User initiated resume processing
+[2025-10-07 11:29:22] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 11:29:34] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 11:29:34] Analysis started: Generating comprehensive match analysis
+[2025-10-07 11:30:31] Analysis completed: Match score: 72
+[2025-10-07 11:35:34] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:35:37] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:35:43] Request: GET index
+[2025-10-07 11:37:04] Request: POST index
+[2025-10-07 11:37:04] Resume upload attempt: User initiated resume processing
+[2025-10-07 11:37:04] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 11:37:18] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 11:37:18] Analysis started: Generating comprehensive match analysis
+[2025-10-07 11:38:13] Analysis completed: Match score: 100
+[2025-10-07 11:40:14] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:40:16] Application started: Enhanced Resume Matcher v2.1 - Optimized Session Management
+[2025-10-07 11:40:28] Request: GET index
+[2025-10-07 11:41:01] Request: POST index
+[2025-10-07 11:41:01] Resume upload attempt: User initiated resume processing
+[2025-10-07 11:41:01] Parsing started: Resume: 71762132040_PROFILE.pdf
+[2025-10-07 11:41:07] Parsing completed: Both resume and JD parsed successfully
+[2025-10-07 11:41:07] Analysis started: Generating comprehensive match analysis
+[2025-10-07 11:41:46] Analysis completed: Match score: 72
+[2025-10-07 11:43:09] Request: GET download
+[2025-10-07 11:43:09] Download requested: improvement_plan

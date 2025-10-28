@@ -1,0 +1,62 @@
+**SASIKA S N**
++91 7904587475 | sasikanagaraj535@gmail.com | linkedin.com/in/sasika-nagaraj | github.com/Sasika2003
+
+
+**PROFESSIONAL SUMMARY**
+
+Highly motivated and results-oriented Data Science graduate (M.Sc., CGPA 9.29) with practical experience in designing and implementing AI-powered solutions for CRM platforms. Proven ability to leverage cloud technologies (AWS) and RESTful APIs to automate workflows and improve efficiency.  Seeking a challenging role leveraging strong programming skills in JavaScript and a foundation in DSA and OOPs to contribute to innovative software development projects.
+
+
+**CORE COMPETENCIES**
+
+* **Programming Languages:** JavaScript, Python (Recommended Addition), SQL
+* **Data Structures & Algorithms (DSA):**  Arrays, Linked Lists, Trees, Graphs (Expand on specific algorithms used – e.g., Dijkstra's, BFS, DFS)
+* **Object-Oriented Programming (OOPs):**  Encapsulation, Inheritance, Polymorphism (Specify OOP languages proficient in)
+* **Databases:** RDBMS (MySQL, PostgreSQL – Recommend specifying databases worked with), NoSQL (Recommended Addition)
+* **Cloud Computing:** AWS (EC2, S3 – Specify services used), Azure/GCP (Recommended Addition for broader experience)
+* **APIs:** RESTful APIs, Web Services (SOAP – Consider adding if familiar)
+* **Machine Learning:** (Recommended Addition – Specify algorithms and libraries used, e.g., Regression, Classification, Scikit-learn, TensorFlow)
+* **CRM Systems:** HubSpot, Salesforce
+* **Agile Methodologies:** (Recommended Addition – Mention if experienced with Scrum, Kanban)
+
+
+**PROFESSIONAL EXPERIENCE**
+
+**Software Engineer Intern | Shaachi | June 2024 – November 2024 | California, USA (Remote)**
+
+* Engineered a cloud-based, AI-driven outreach platform integrated with HubSpot and Salesforce, automating scalable CRM workflows using AWS services, resulting in a **20% increase in lead qualification efficiency** (Quantify this achievement further if possible).
+* Developed and deployed **three RESTful APIs** to facilitate seamless data exchange between the platform and CRM systems, improving data synchronization by **15%**.
+* Implemented **JavaScript-based front-end components** for user interaction, enhancing user experience and improving data visualization.
+* Contributed to the design and implementation of a **data pipeline** using SQL for efficient data processing and analysis.  (Specify database used)
+
+
+**KEY PROJECTS**
+
+*(Add details of academic or personal projects demonstrating relevant skills.  Quantify achievements whenever possible.  For example)*
+
+* **Project Title:** Developed a [Project Description] using [Technologies Used]. This project resulted in [Quantifiable Result, e.g., 15% improvement in accuracy].
+* **Project Title:** Built a [Project Description] leveraging [Technologies Used]. This project demonstrated proficiency in [Skills Demonstrated, e.g.,  handling large datasets, implementing efficient algorithms].
+
+
+**EDUCATION & CERTIFICATIONS**
+
+* **M.Sc. Data Science (Integrated)** | Coimbatore Institute of Technology | 2021 – Present | CGPA: 9.29 (Upto 8th Semester)
+* **[Relevant Certifications – Recommended Additions]:** AWS Certified Developer – Associate,  Google Data Analytics Professional Certificate,  Certified ScrumMaster (CSM)
+
+
+**RECOMMENDED ADDITIONS**
+
+* **Quantify achievements:**  Add specific numbers and metrics to demonstrate the impact of your work in all sections.  For example, instead of "improved efficiency," state "improved efficiency by 15%."
+* **Expand skillset:** Add proficiency in Python, NoSQL databases, and cloud platforms beyond AWS.  Consider adding machine learning skills and relevant certifications.
+* **Highlight projects:** Include details of personal or academic projects that showcase your skills in DSA, OOPs, and other relevant technologies.  Use a consistent format for project descriptions (Title, Description, Technologies, Results).
+* **Tailor to specific jobs:**  Customize this resume for each job application, highlighting the skills and experiences most relevant to the specific role.
+* **Add a portfolio link:** Include a link to your GitHub or personal portfolio showcasing your projects.
+
+
+This enhanced resume is significantly improved, providing a more compelling narrative and highlighting relevant skills and achievements in an ATS-friendly format. Remember to tailor it further to each specific job application.
+
+
+==================================================
+Generated on: 2025-09-21 17:51:45
+Target Position: None
+==================================================

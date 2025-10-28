@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Matcher & Interview Simulator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>🎯 AI Resume Matcher</h1>
+                <p>Upload your resume and job description to get personalized matching analysis, improved resume, cover letter, and interview questions</p>
+            </div>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }}">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+
+            <form method="post" enctype="multipart/form-data" id="resumeForm">
+                <div class="form-group">
+                    <label for="resume">📄 Upload Resume (PDF or TXT)</label>
+                    <div class="file-upload">
+                        <input type="file" name="resume" id="resume" accept=".pdf,.txt" required>
+                        <label for="resume" class="file-upload-label" id="fileLabel">
+                            <span id="fileText">Choose file or drag and drop here</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="job_description">💼 Job Description</label>
+                    <textarea 
+                        name="job_description" 
+                        id="job_description" 
+                        class="form-control" 
+                        rows="10" 
+                        placeholder="Paste the job description here..." 
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn" id="submitBtn">
+                        <span id="btnText">🚀 Analyze & Generate</span>
+                        <span id="loadingSpinner" class="loading" style="display: none;"></span>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h3>✨ Features</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px;">
+                <div class="skill-category">
+                    <h4>🎯 Smart Matching</h4>
+                    <p>AI-powered skill matching between your resume and job requirements with detailed analysis.</p>
+                </div>
+                <div class="skill-category">
+                    <h4>📝 Resume Enhancement</h4>
+                    <p>Get an improved version of your resume tailored to the specific job posting.</p>
+                </div>
+                <div class="skill-category">
+                    <h4>📄 Cover Letter</h4>
+                    <p>Generate a personalized cover letter that highlights your relevant skills and experience.</p>
+                </div>
+                <div class="skill-category">
+                    <h4>🎤 Interview Prep</h4>
+                    <p>Practice with AI-generated interview questions and get real-time feedback on your answers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // File upload handling
+        const fileInput = document.getElementById('resume');
+        const fileLabel = document.getElementById('fileLabel');
+        const fileText = document.getElementById('fileText');
+        const form = document.getElementById('resumeForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const btnText = document.getElementById('btnText');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+
+        fileInput.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                fileLabel.classList.add('has-file');
+                fileText.textContent = `Selected: ${file.name}`;
+            } else {
+                fileLabel.classList.remove('has-file');
+                fileText.textContent = 'Choose file or drag and drop here';
+            }
+        });
+
+        // Form submission handling
+        form.addEventListener('submit', function(e) {
+            submitBtn.disabled = true;
+            btnText.style.display = 'none';
+            loadingSpinner.style.display = 'inline-block';
+        });
+
+        // Drag and drop functionality
+        fileLabel.addEventListener('dragover', function(e) {
+            e.preventDefault();
+            fileLabel.style.borderColor = '#667eea';
+            fileLabel.style.background = '#f0f2ff';
+        });
+
+        fileLabel.addEventListener('dragleave', function(e) {
+            e.preventDefault();
+            fileLabel.style.borderColor = '#e1e8ed';
+            fileLabel.style.background = '#f8f9fa';
+        });
+
+        fileLabel.addEventListener('drop', function(e) {
+            e.preventDefault();
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                fileInput.files = files;
+                fileLabel.classList.add('has-file');
+                fileText.textContent = `Selected: ${files[0].name}`;
+            }
+            fileLabel.style.borderColor = '#e1e8ed';
+            fileLabel.style.background = '#f8f9fa';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Simulator - AI Resume Matcher</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>🎤 Interview Simulator</h1>
+                <p>Practice your interview skills with AI-generated questions and get real-time feedback</p>
+            </div>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }}">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+        </div>
+
+        {% if done %}
+            <!-- Interview Complete -->
+            <div class="card">
+                <div class="interview-container">
+                    <div class="interview-progress">
+                        <h2>🎉 Interview Complete!</h2>
+                        <p>Congratulations! You have completed all {{ total_questions }} interview questions.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+
+                    {% if feedback %}
+                    <div class="feedback-section">
+                        <h4>📝 Final Feedback</h4>
+                        <div class="feedback-text">{{ feedback }}</div>
+                    </div>
+                    {% endif %}
+
+                    <div class="navigation">
+                        <a href="/" class="btn">🔄 Analyze Another Resume</a>
+                        <a href="/interview" class="btn btn-secondary">🔄 Retake Interview</a>
+                    </div>
+                </div>
+            </div>
+        {% else %}
+            <!-- Interview in Progress -->
+            <div class="card">
+                <div class="interview-container">
+                    <!-- Progress Bar -->
+                    <div class="interview-progress">
+                        <h3>Question {{ q_num + 1 }} of {{ total }}</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: {{ ((q_num + 1) / total * 100) }}%;"></div>
+                        </div>
+                        <p>{{ ((q_num + 1) / total * 100) | round(1) }}% Complete</p>
+                    </div>
+
+                    <!-- Current Question -->
+                    <div class="interview-question">
+                        <h3>💭 Question {{ q_num + 1 }}</h3>
+                        <p>{{ question }}</p>
+                    </div>
+
+                    <!-- Answer Form -->
+                    <form method="post" id="answerForm">
+                        <div class="form-group">
+                            <label for="answer">✍️ Your Answer</label>
+                            <textarea 
+                                name="answer" 
+                                id="answer" 
+                                class="interview-answer" 
+                                placeholder="Type your answer here..." 
+                                required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn" id="submitBtn">
+                                <span id="btnText">📤 Submit Answer</span>
+                                <span id="loadingSpinner" class="loading" style="display: none;"></span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Previous Feedback -->
+                    {% if feedback %}
+                    <div class="feedback-section">
+                        <h4>📝 Previous Feedback</h4>
+                        <div class="feedback-text">{{ feedback }}</div>
+                    </div>
+                    {% endif %}
+
+                    <!-- Navigation -->
+                    <div class="navigation">
+                        <a href="/" class="btn btn-secondary">🏠 Back to Home</a>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+
+    <script>
+        // Form submission handling
+        const form = document.getElementById('answerForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const btnText = document.getElementById('btnText');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                const answer = document.getElementById('answer').value.trim();
+                if (!answer) {
+                    e.preventDefault();
+                    alert('Please provide an answer before submitting.');
+                    return;
+                }
+                
+                submitBtn.disabled = true;
+                btnText.style.display = 'none';
+                loadingSpinner.style.display = 'inline-block';
+            });
+        }
+
+        // Auto-resize textarea
+        const textarea = document.getElementById('answer');
+        if (textarea) {
+            textarea.addEventListener('input', function() {
+                this.style.height = 'auto';
+                this.style.height = this.scrollHeight + 'px';
+            });
+        }
+
+        // Character count for answer
+        if (textarea) {
+            const charCount = document.createElement('div');
+            charCount.style.textAlign = 'right';
+            charCount.style.fontSize = '0.9em';
+            charCount.style.color = '#7f8c8d';
+            charCount.style.marginTop = '5px';
+            textarea.parentNode.appendChild(charCount);
+
+            textarea.addEventListener('input', function() {
+                const count = this.value.length;
+                charCount.textContent = `${count} characters`;
+                if (count > 1000) {
+                    charCount.style.color = '#e74c3c';
+                } else if (count > 500) {
+                    charCount.style.color = '#f39c12';
+                } else {
+                    charCount.style.color = '#7f8c8d';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

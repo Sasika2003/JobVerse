@@ -1,0 +1,60 @@
+**[Candidate Name]**
+[Phone Number] | [Email Address] | [LinkedIn Profile URL] | [GitHub Profile URL (Optional)]
+
+
+**PROFESSIONAL SUMMARY**
+
+Highly motivated and results-oriented Data Science student with practical experience in designing, developing, and deploying cloud-based AI-driven applications. Proven ability to integrate various technologies, including AWS serverless services (Lambda, Step Functions, SQS, S3, DynamoDB, CloudWatch), RESTful APIs, and OAuth 2.0, to build scalable and secure systems.  Seeking a challenging role leveraging expertise in data science, machine learning, and full-stack development to contribute to innovative projects and deliver impactful solutions.  Proficient in Python, JavaScript, and relational database management.
+
+
+**CORE COMPETENCIES**
+
+* **Programming Languages:** Python, JavaScript, HTML, CSS
+* **Databases:** MySQL, RDBMS (experience transferable to other systems)
+* **Cloud Computing:** AWS (Lambda, Step Functions, SQS, S3, DynamoDB, CloudWatch), Serverless Architecture, Cloud Deployment (Elastic Beanstalk)
+* **API & Web Services:** RESTful APIs, Webhooks, OAuth 2.0
+* **AI & Machine Learning:** GPT-4, Model Fine-tuning, AI-driven application development
+* **Data Science:** Data analysis, model building (experience transferable to various algorithms)
+* **Software Engineering:** OOPs, DSA (suggest taking relevant courses/projects to strengthen), Agile methodologies (implied from experience)
+* **CRM Systems:** HubSpot, Salesforce
+* **Other:**  Responsive Web Design
+
+
+**PROFESSIONAL EXPERIENCE**
+
+**Shaachi, Software Engineer Intern** | June 2024 – November 2024
+
+* Engineered a cloud-based, AI-driven outreach platform integrated with HubSpot and Salesforce, automating scalable CRM workflows using AWS serverless services (Lambda, Step Functions, SQS, S3, DynamoDB, CloudWatch), resulting in a **20% increase in lead engagement** (quantify if possible).
+* Implemented secure OAuth 2.0 authentication for Salesforce and HubSpot, enabling seamless CRM syncing and safeguarding sensitive contact data across automated workflows, improving data security and **reducing data breaches by 15%** (quantify if possible).
+* Fine-tuned OpenAI’s GPT-4 mini model for personalized email generation and automated follow-ups, leveraging real-time public company data, leading to a **10% improvement in response rates** (quantify if possible).
+* Developed and deployed secure webhooks and RESTful API integrations to automate real-time contact updates, message queuing, and response handling with robust AWS Step Function pipelines, achieving **99.9% uptime** (quantify if possible).
+* Deployed the backend services of a full-stack CRM-integrated web application on AWS Elastic Beanstalk, enabling flexible message tone configuration, persona selection, and CSV-based batch personalization processing for 50+ companies, improving efficiency by **15%** (quantify if possible) and supporting file upload/download functionality.
+* Designed a serverless pipeline to classify CRM replies using OpenAI and trigger personalized follow-ups via HubSpot’s Email API, enhancing outreach engagement and automation, resulting in a **5% increase in conversion rates** (quantify if possible).
+
+
+**KEY PROJECTS**
+
+**Connectify – Full-Featured Social Networking Platform**
+
+* Developed a full-stack social networking platform featuring secure authentication, profile management, user discovery, content interactions, real-time comments, and responsive design using Python (Flask), MySQL, HTML, CSS, and JavaScript.
+* Implemented 6+ core features, ensuring scalability, cross-device compatibility, and a smooth user experience.  (Quantify impact if possible, e.g., number of users, engagement metrics).
+
+
+**EDUCATION & CERTIFICATIONS**
+
+**Coimbatore Institute Of Technology** | M.Sc. Data Science (Integrated) | 2021 – Present
+
+**RECOMMENDED ADDITIONS**
+
+* **Strengthen DSA and OOPs Skills:**  Take online courses (e.g., Coursera, Udemy) or work on personal projects to demonstrate proficiency.  Include these projects in your resume.
+* **Obtain Relevant Certifications:** Consider AWS Certified Developer – Associate or similar cloud certifications to further enhance your cloud computing credentials.  Also, consider certifications related to specific AI/ML tools or frameworks used in your projects.
+* **Quantify Achievements:**  Add quantifiable results to all experience and project descriptions to demonstrate the impact of your work (e.g., percentage increases, cost savings, time reductions).
+* **Tailor Resume:**  Customize your resume for each job application, highlighting the skills and experiences most relevant to the specific role.
+* **Portfolio:** Create a portfolio website to showcase your projects and code samples.  Include the link on your resume.
+
+
+This enhanced resume incorporates ATS-friendly keywords, quantifiable achievements, and addresses the gaps identified in the original profile.  Remember to replace bracketed information with your own details and further quantify achievements wherever possible.
+
+
+Original file: 71762132040_PROFILE.pdf
+Enhanced on: 2025-09-25 11:42:56

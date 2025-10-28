@@ -1,0 +1,66 @@
+**[Candidate Name]**
+[Phone Number] | [Email Address] | [LinkedIn Profile URL] | [GitHub Profile URL (Optional)]
+
+
+**PROFESSIONAL SUMMARY**
+
+Highly motivated and results-oriented Data Science student with practical experience in building and deploying cloud-based, AI-driven applications. Proven ability to design, develop, and implement scalable, secure, and efficient web applications using Python, Flask, and AWS services.  Seeking a challenging role leveraging expertise in RESTful APIs, database management (RDBMS), and cloud technologies to contribute to innovative software solutions.  Strong foundation in data structures and algorithms (DSA) and object-oriented programming (OOPs).
+
+
+**CORE COMPETENCIES**
+
+* **Programming Languages:** Python, JavaScript, C++ (Recommended Addition)
+* **Databases:** MySQL, RDBMS (general proficiency)
+* **Cloud Computing:** AWS (Lambda, Step Functions, SQS, S3, DynamoDB, CloudWatch, Elastic Beanstalk), Cloud (general proficiency)
+* **Web Technologies:** HTML, CSS, JavaScript, RESTful APIs, Web Services, Webhooks
+* **AI/ML:** OpenAI (GPT-4), Machine Learning (Recommended Addition – mention specific algorithms if applicable)
+* **Software Engineering:** DSA, OOPs, Agile Methodologies (Recommended Addition), Version Control (Git – Recommended Addition)
+* **CRM Integration:** HubSpot, Salesforce
+* **Other:** OAuth 2.0, Data Science,  Serverless Architecture
+
+
+**PROFESSIONAL EXPERIENCE**
+
+**Shaachi, Coimbatore, India**  | **Software Engineer Intern** | June 2024 – November 2024
+
+* Engineered a cloud-based, AI-driven outreach platform integrated with HubSpot and Salesforce, automating CRM workflows and resulting in a **20% increase in lead engagement** (quantify if possible).  Utilized AWS Lambda, Step Functions, SQS, S3, and DynamoDB for scalable and cost-effective deployment.
+* Implemented secure OAuth 2.0 authentication for Salesforce and HubSpot, enabling seamless CRM syncing and safeguarding sensitive data across automated workflows, reducing security vulnerabilities by **X%** (quantify if possible).
+* Fine-tuned OpenAI's GPT-4 mini model for personalized email generation, achieving a **Y% improvement in open rates** (quantify if possible) using real-time data from blogs, news, and social feeds.
+* Developed and deployed secure webhooks and RESTful API integrations to automate real-time contact updates and response handling within robust AWS Step Function pipelines, improving processing speed by **Z%** (quantify if possible).
+* Deployed backend services of a full-stack CRM-integrated web application on AWS Elastic Beanstalk, enabling flexible message tone configuration and CSV-based batch processing for **50+ companies**, supporting file upload/download functionality for scalable lead engagement.
+* Designed a serverless pipeline to classify CRM replies using OpenAI and trigger personalized follow-ups via HubSpot's Email API, enhancing outreach engagement and automation by **W%** (quantify if possible).
+
+
+**KEY PROJECTS**
+
+**Connectify – Social Networking Platform**
+
+* Developed a full-featured social networking platform using Python, Flask, and MySQL, showcasing proficiency in building scalable and interactive web applications.
+* Implemented 6+ core features including secure authentication, profile management, user discovery, content interactions, real-time comments, and responsive design, ensuring cross-device compatibility and a seamless user experience.  (Quantify impact if possible – e.g., number of users, features used, etc.)
+
+
+**EDUCATION & CERTIFICATIONS**
+
+**Coimbatore Institute of Technology, Coimbatore, India** | **M.Sc. Data Science (Integrated)** | 2021 – Present
+
+**Recommended Certifications:** AWS Certified Developer – Associate,  AWS Certified Solutions Architect – Associate (Choose based on career goals)
+
+
+**RECOMMENDED ADDITIONS**
+
+* **Quantify achievements:**  Add quantifiable results to all experience descriptions (e.g., percentage increase in efficiency, cost savings, user engagement).
+* **Add keywords:** Incorporate more keywords from the target job description throughout the resume.
+* **Learn C++:**  The target job description lists C++ as a required skill.  Focus on learning the basics and adding it to your skillset.
+* **Obtain relevant certifications:**  Pursuing AWS certifications will significantly strengthen your application.
+* **Highlight Agile methodologies and Git:**  Mention experience with Agile methodologies and Git version control in your experience section.
+* **Add a portfolio link:** If you have a portfolio website showcasing your projects, include a link in your contact information.
+* **Tailor to each job:** Customize this resume for each job application, highlighting the most relevant skills and experiences.  The key responsibilities section of the target job description is crucial for this customization.
+
+
+This enhanced resume is ATS-friendly due to its clear structure, consistent formatting, and use of keywords. Remember to replace the bracketed information with your own details and quantify your achievements whenever possible.  The recommended additions will significantly improve your chances of getting an interview.
+
+
+==================================================
+Generated on: 2025-09-21 19:04:25
+Target Position: Job Title
+==================================================

@@ -1,0 +1,12 @@
+[Current Date]
+
+Dear Hiring Manager,
+
+I am writing to express my enthusiastic interest in the Developer position at your company, which I discovered through [mention where you learned about the position, e.g., your company's career page/LinkedIn]. With a strong academic foundation in Data Science and practical experience in full-stack development and robust system design, I am confident my skills and passion align perfectly with the innovative challenges your team addresses.
+
+My M.Sc. in Data Science (Integrated) from Coimbatore Institute Of Technology, where I maintained a CGPA of 9.29, has equipped me with a robust understanding of **Algorithms**, **Data Structures
+
+==================================================
+Generated on: 2025-10-07 11:37:41
+Target Position: Developer
+==================================================

@@ -1,0 +1,14 @@
+[Current Date]
+
+Dear Hiring Manager,
+
+I am writing to express my enthusiastic interest in the Software Developer position at your company, which I discovered on your career page. With a strong academic foundation in Data Science and practical experience in software development, I am eager to leverage my skills in building robust and innovative applications, and I am confident my profile aligns perfectly with the requirements of this role.
+
+During my Software Engineer Internship at Shaachi, I gained valuable experience in developing AI-powered solutions, which honed my ability to translate complex requirements into functional software. My practical exposure to **RESTful APIs**, **Java**, and **DBMS** principles, combined with a deep understanding of **Data Structures and Algorithms** and **Object-Oriented Programming**, has prepared me to contribute effectively to your development team from day one.
+
+My project, "Connectify," a full-featured social networking platform,
+
+==================================================
+Generated on: 2025-10-07 10:50:51
+Target Position: Software Developer
+==================================================
